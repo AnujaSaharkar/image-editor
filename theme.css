@@ -1,0 +1,47 @@
+:root{
+    --bgprimary-color: rgb(17, 16, 16);
+    --bgsecondary-color:rgb(33, 32, 32);
+    --bgtertiary-color:rgb(37, 36, 36);
+    --bgquaternary-color:rgb(59, 58, 58);
+    --bgactive-color:rgb(249, 179, 179);
+    --bgbtn-color: white;
+    --bgsuccess-color:green;
+    --bgdanger-color:red;
+
+    --textprimary-color:rgb(241, 233, 233);
+    --textsecondary-color:rgb(193, 184, 184);
+    --textactive-color:rgb(242, 101, 101);
+
+    --padding-sm:0.5rem;
+    --padding-md:1rem;
+    --padding-lg:1.5rem;
+    --padding-xl:2rem;
+    --padding-2xl:3rem;
+
+    --margin-sm:0.5rem;
+    --margin-md:1rem;
+    --margin-lg:1.5rem;
+    --margin-xl:2rem;
+    --margin-2xl:3rem;
+
+    --gutter-sm:0.5rem;
+    --gutter-md:1rem;
+    --gutter-lg:1.5rem;
+    --gutter-xl:2rem;
+    --gutter-2xl:3rem;
+
+    --fontsize-sm:0.875rem;
+    --fontsize-md:1rem;
+    --fontsize-lg:1.125rem;
+    --fontsize-xl:1.23rem;
+    --fontsize-2xl:1.5rem;
+
+    --borderradius-sm:0.2rem;
+    --borderradius-md: 0.25rem;
+    --borderradius-lg: 0.3rem;
+    --borderradius-xl: 0.4rem;
+    --borderradius-2xl: 0.5rem;
+
+
+}
+
